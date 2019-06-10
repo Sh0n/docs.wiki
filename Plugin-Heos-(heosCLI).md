@@ -1,4 +1,4 @@
-# Plugin Heos (heosCLI)
+# Documentation
 
 ## Description
 Le plugin Heos vous permet le contrôle des appareils comptable avec le protocol Heos.
