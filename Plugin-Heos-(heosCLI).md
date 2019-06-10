@@ -16,6 +16,7 @@ Une fois les deux ports renseignés, le daemon démarre. Rendez-vous dans les é
 
 ## Ajout d'un équipement
 Lors de l'ajout d'un équipement, plusieurs choses sont nécessaires : 
+![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot2.png)
 * IP : adresse IP de l'appareil
 * PID : PID de l'appareil
 > Le PID s'obtient en exécutant le commande suivante via Telnet : heos://player/get_players
@@ -29,3 +30,11 @@ Lors de l'ajout d'un équipement, plusieurs choses sont nécessaires :
 Le plugin dispose d'un widget personnalisé. 
 
 Celui-ci contient toutes les commandes actuellement fonctionnelles.
+![Screenshot](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot1.jpg)
+
+Le widget mobile est en cours.
+
+## Bug reports ou demande d'évolution ?
+Pout tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] HEOS (Marantz/Denon)](https://www.jeedom.com/forum/viewtopic.php?f=142&t=45585).
+
+Je m'efforcerais de répondre dans les meilleurs délais à vos requêtes :)
