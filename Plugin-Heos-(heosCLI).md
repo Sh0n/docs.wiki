@@ -1,11 +1,9 @@
-# Documentation
-
-## Description
+# Description
 Le plugin Heos vous permet le contrôle des appareils comptable avec le protocol Heos.
 
-Ce protocole fonctionne via une connection Telnet sur le port 1255 des appareils compatible.
+Ce protocole fonctionne via une connexion Telnet sur le port 1255 des appareils compatible.
 
-## Utilisation
+# Utilisation
 Après installation, renseignez dans la configuration du plugin le port telnet pour le protocol Heos ainsi que le port par défaut telnet de votre appareil. En effet certaines commandes ne sont pas inclus dans les commandes Heos et seront donc envoyées via le port telnet classique.
 
 > Par défaut, le port Telnet Heos est normalement 1255.
@@ -14,7 +12,7 @@ Après installation, renseignez dans la configuration du plugin le port telnet p
 
 Une fois les deux ports renseignés, le daemon démarre. Rendez-vous dans les équipements.
 
-## Ajout d'un équipement
+# Ajout d'un équipement
 Lors de l'ajout d'un équipement, plusieurs choses sont nécessaires : 
 ![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot2.png)
 * IP : adresse IP de l'appareil
@@ -26,13 +24,16 @@ Lors de l'ajout d'un équipement, plusieurs choses sont nécessaires :
 
 ### Récupération du PID
 Le PID peut être récupéré manuelle via telnet et la commande **heos://player/get_players**.
-Le plugin propose également la récupération automatique du PID simplement :
+
+Le plugin propose également la récupération automatique du PID en un clic :
 * Renseigner l'adresse IP du player cible
 * Cliquer sur le bouton **Récupérer le PID**
 
 ![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot3.png)
 
-## Widget
+Si tout est ok, le champ PID se remplira automatiquement avec la valeur renvoyée par le player à l'adresse IP indiquée.
+
+# Widget
 Le plugin dispose d'un widget personnalisé. 
 
 Celui-ci contient toutes les commandes actuellement fonctionnelles.
@@ -40,7 +41,7 @@ Celui-ci contient toutes les commandes actuellement fonctionnelles.
 
 Le widget mobile est en cours.
 
-## Bug reports ou demande d'évolution ?
+# Bug report ou demande d'évolution ?
 Pout tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] HEOS (Marantz/Denon)](https://www.jeedom.com/forum/viewtopic.php?f=142&t=45585).
 
 Je m'efforcerais de répondre dans les meilleurs délais à vos requêtes :)
