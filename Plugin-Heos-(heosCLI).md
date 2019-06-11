@@ -17,7 +17,7 @@ Lors de l'ajout d'un équipement, plusieurs choses sont nécessaires :
 ![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot21.png)
 * IP : adresse IP de l'appareil
 * PID : PID de l'appareil
-> Le PID s'obtient en exécutant le commande suivante via Telnet : heos://player/get_players
+> Voir ci-dessous pour la récupération du PID (manuelle ou automatique)
 * Le pas de modification du volume (1 par défaut)
 * La couleur de l'image par défaut du widget
 * La luminosité par défaut de l'afficheur du player
