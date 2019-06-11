@@ -24,7 +24,13 @@ Lors de l'ajout d'un équipement, plusieurs choses sont nécessaires :
 * La couleur de l'image par défaut du widget
 * La luminosité par défaut de l'afficheur du player
 
-**`NOTE : Dans une prochaine version, la découverte des players se fera de façon automatique`**
+### Récupération du PID
+Le PID peut être récupéré manuelle via telnet et la commande **heos://player/get_players**.
+Le plugin propose également la récupération automatique du PID simplement :
+* Renseigner l'adresse IP du player cible
+* Cliquer sur le bouton **Récupérer le PID**
+
+![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot3.png)
 
 ## Widget
 Le plugin dispose d'un widget personnalisé. 
