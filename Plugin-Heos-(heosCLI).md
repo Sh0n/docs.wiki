@@ -4,7 +4,7 @@ Le plugin Heos vous permet le contrôle des appareils comptable avec le protocol
 Ce protocole fonctionne via une connexion Telnet sur le port 1255 des appareils compatible.
 
 # Utilisation
-Après installation, renseignez dans la configuration du plugin le port telnet pour le protocol Heos ainsi que le port par défaut telnet de votre appareil. En effet certaines commandes ne sont pas inclus dans les commandes Heos et seront donc envoyées via le port telnet classique.
+Après installation, renseignez dans la configuration du plugin le port telnet pour le protocol Heos ainsi que le port par défaut telnet de votre appareil. En effet certaines commandes ne sont pas inclues dans les commandes Heos et seront donc envoyées via le port telnet classique.
 
 > Par défaut, le port Telnet Heos est normalement 1255.
 
@@ -15,23 +15,26 @@ Une fois les deux ports renseignés, le daemon démarre. Rendez-vous dans les é
 # Ajout d'un équipement
 Lors de l'ajout d'un équipement, plusieurs choses sont nécessaires : 
 ![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot21.png)
-* IP : adresse IP de l'appareil
+* Adresse IP : adresse IP de l'appareil
 * PID : PID de l'appareil
 > Voir ci-dessous pour la récupération du PID (manuelle ou automatique)
-* Le pas de modification du volume (1 par défaut)
+* Le pas de modification du volume
+> Valeur par défaut : 1
 * La couleur de l'image par défaut du widget
+> Valeurs possibles : Blanche (valeur par défaut) ou Noire
 * La luminosité par défaut de l'afficheur du player
+> Valeurs possibles : 25% (valeur par défaut), 50%, 75%, 100%
 
 ### Récupération du PID
-Le PID peut être récupéré manuelle via telnet et la commande **heos://player/get_players**.
-
-Le plugin propose également la récupération automatique du PID en un clic :
+Le plugin propose la récupération automatique du PID en un clic :
 * Renseigner l'adresse IP du player cible
 * Cliquer sur le bouton **Récupérer le PID**
 
 ![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot3.png)
 
 Si tout est ok, le champ PID se remplira automatiquement avec la valeur renvoyée par le player à l'adresse IP indiquée.
+
+Le PID peut également être récupéré manuellement via telnet à l'aide de la commande **heos://player/get_players**.
 
 # Widget
 Le plugin dispose d'un widget personnalisé. 
