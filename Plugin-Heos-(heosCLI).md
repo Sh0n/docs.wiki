@@ -14,7 +14,7 @@ Une fois les deux ports renseignés, le daemon démarre. Rendez-vous dans les é
 
 # Ajout d'un équipement
 Lors de l'ajout d'un équipement, plusieurs choses sont nécessaires : 
-![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot2.png)
+![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot21.png)
 * IP : adresse IP de l'appareil
 * PID : PID de l'appareil
 > Le PID s'obtient en exécutant le commande suivante via Telnet : heos://player/get_players
