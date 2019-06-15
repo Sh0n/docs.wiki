@@ -24,6 +24,8 @@ Lors de l'ajout d'un équipement, plusieurs choses sont nécessaires :
 > Valeurs possibles : Blanche (valeur par défaut) ou Noire
 * La luminosité par défaut de l'afficheur du player
 > Valeurs possibles : 25% (valeur par défaut), 50%, 75%, 100%
+> Identifiant HEOS
+* Les identifiant Heos permettent au plugin d'accéder à certaines fonctions nécessitant l'enregistrement de son compte comme par exemple l'accès aux favoris Heos. Pour créer un identifiant Heos, consulter la notice de votre appareil.
 
 ### Récupération du PID
 Le plugin propose la récupération automatique du PID en un clic :
