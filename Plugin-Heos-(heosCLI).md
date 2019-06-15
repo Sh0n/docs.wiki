@@ -14,7 +14,7 @@ Une fois les deux ports renseignés, le daemon démarre. Rendez-vous dans les é
 
 # Ajout d'un équipement
 Lors de l'ajout d'un équipement, plusieurs choses sont nécessaires : 
-![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot21.png)
+![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot11.png)
 * Adresse IP : adresse IP de l'appareil
 * PID : PID de l'appareil
 > Voir ci-dessous pour la récupération du PID (manuelle ou automatique)
@@ -24,8 +24,8 @@ Lors de l'ajout d'un équipement, plusieurs choses sont nécessaires :
 > Valeurs possibles : Blanche (valeur par défaut) ou Noire
 * La luminosité par défaut de l'afficheur du player
 > Valeurs possibles : 25% (valeur par défaut), 50%, 75%, 100%
-> Identifiant HEOS
-* Les identifiant Heos permettent au plugin d'accéder à certaines fonctions nécessitant l'enregistrement de son compte comme par exemple l'accès aux favoris Heos. Pour créer un identifiant Heos, consulter la notice de votre appareil.
+* Identifiant HEOS
+> Les identifiant Heos permettent au plugin d'accéder à certaines fonctions nécessitant l'enregistrement de son compte comme par exemple l'accès aux favoris Heos. Pour créer un identifiant Heos, consulter la notice de votre appareil.
 
 ### Récupération du PID
 Le plugin propose la récupération automatique du PID en un clic :
@@ -42,7 +42,7 @@ Le PID peut également être récupéré manuellement via telnet à l'aide de la
 Le plugin dispose d'un widget personnalisé. 
 
 Celui-ci contient toutes les commandes actuellement fonctionnelles.
-![Screenshot](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot1.jpg)
+![Screenshot](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot10.png)
 
 Le widget mobile est en cours.
 
