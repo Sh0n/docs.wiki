@@ -12,6 +12,12 @@ Lors de la création d'un équipement, deux champs sont nécessaires et obligato
 * Port : port de communication utilisé pour le telnet
 > Par défaut, le port Telnet classique est 23.
 
+Trois autres champs sont également disponibles mais optionnels :
+* Login
+* Mot de passe
+* Délai (en millisecondes)
+> Le délai correspond au temps à attendre entre l'envoi du login et l'envoi du mot de passe, et/ou entre l'envoi du mot de passe et l'envoi de la commande. 
+
 # Bug report ou demande d'évolution ?
 Pout tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] Telnet](https://www.jeedom.com/forum/viewtopic.php?f=135&t=45796).
 
