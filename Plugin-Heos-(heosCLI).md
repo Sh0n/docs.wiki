@@ -42,7 +42,15 @@ Le plugin dispose d'un widget personnalisé.
 Celui-ci contient toutes les commandes actuellement fonctionnelles.
 ![Screenshot](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot10.png)
 
-Le widget mobile est en cours.
+Le widget mobile est en cours.a
+
+# Autres commandes disponibles
+D'autres commandes (hors celles du widget donc) sont disponibles notamment pour être utilisées dans un scénario.
+Ces commandes proposent une liste de choix possibles : 
+
+* Power : [On] [Off]
+* Mute : [On] [Off]
+* Luminosité : [0%] [25%] [50%] [75%] [100%]
 
 # Bug report ou demande d'évolution ?
 Pout tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] HEOS (Marantz/Denon)](https://www.jeedom.com/forum/viewtopic.php?f=142&t=45585).
