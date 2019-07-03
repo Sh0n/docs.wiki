@@ -40,9 +40,24 @@ Si tout est ok, le champ PID se remplira automatiquement avec la valeur renvoyé
 Le plugin dispose d'un widget personnalisé. 
 
 Celui-ci contient toutes les commandes actuellement fonctionnelles.
-![Screenshot](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot10.png)
 
-Le widget mobile est en cours.a
+![Screenshot](https://github.com/Sh0n/docs/blob/master/heosCLI/screenshot_100.png)
+
+### Commandes disponibles dans le widget
+* Play, Pause, Précédent, Suivant
+* Volume +, Volume -, Mute
+* Toogle On/Off
+* Toogle afficheur On/Off
+* Toogle loudness On/Off
+* Voir (et lancer) un favoris Heos
+* Voir (et créer) un groupe Heos
+
+### Informations disponibles sur le widget
+* Etat du player : Lecture en cours, Play, Pause, Stop
+* Détail sur le média en cours de lecture : Titre, album, artiste
+* Volume
+
+Le widget mobile est en cours.
 
 # Autres commandes disponibles
 D'autres commandes (hors celles du widget donc) sont disponibles notamment pour être utilisées dans un scénario.
