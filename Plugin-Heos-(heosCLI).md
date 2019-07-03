@@ -1,7 +1,7 @@
 # Description
 Le plugin Heos vous permet le contrôle des appareils comptable avec le protocol Heos.
 
-Ce protocole fonctionne via une connexion Telnet sur le port 1255 des appareils compatible.
+Ce protocole fonctionne via une connexion Telnet sur le port 1255 des appareils compatibles.
 
 # Utilisation
 Après installation, renseignez dans la configuration du plugin le port telnet pour le protocol Heos ainsi que le port par défaut telnet de votre appareil. En effet certaines commandes ne sont pas inclues dans les commandes Heos et seront donc envoyées via le port telnet classique.
@@ -35,8 +35,6 @@ Le plugin propose la récupération automatique du PID en un clic :
 ![](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot3.png)
 
 Si tout est ok, le champ PID se remplira automatiquement avec la valeur renvoyée par le player à l'adresse IP indiquée.
-
-Le PID peut également être récupéré manuellement via telnet à l'aide de la commande **heos://player/get_players**.
 
 # Widget
 Le plugin dispose d'un widget personnalisé. 
