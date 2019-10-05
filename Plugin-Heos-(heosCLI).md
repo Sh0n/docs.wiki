@@ -66,6 +66,10 @@ Ces commandes proposent une liste de choix possibles :
 * Power : [On] [Off]
 * Mute : [On] [Off]
 * Luminosité : [0%] [25%] [50%] [75%] [100%]
+* Jour un favoris : permet de lancer la lecture d'un des favoris. 
+> L'index du favoris correspond à la position du favoris dans la liste des favoris disponible depuis le widget ou sur l'application Heos (index de départ : 1).
+
+![Screenshot](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot4.png)
 
 # Bug report ou demande d'évolution ?
 Pout tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] HEOS (Marantz/Denon)](https://www.jeedom.com/forum/viewtopic.php?f=142&t=45585).
