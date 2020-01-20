@@ -14,4 +14,4 @@
 
 * [Documentation](https://github.com/Sh0n/docs/wiki/Plugin-WeConnect-(weconnect)) 
 * [Changelog](https://github.com/Sh0n/docs/blob/master/weconnect/Changelog.md)
-* [Forum dédié (support, demandes d'évolutions...)](https://community.jeedom.com/t/plugin-tiers-we-connect-volkswagen/10262)
+* [Forum dédié (support, demandes d'évolutions...)](https://community.jeedom.com/t/plugin-tiers-we-connect-volkswagen)
