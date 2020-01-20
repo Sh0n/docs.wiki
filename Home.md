@@ -13,5 +13,5 @@
 **Plugin WeConnect (weconnect)**
 
 * [Documentation](https://github.com/Sh0n/docs/wiki/Plugin-Telnet-(telnet)) 
-* [Changelog](https://github.com/Sh0n/docs/blob/master/telnet/Changelog.md)
-* [Forum dédié (support, demandes d'évolutions...)](https://www.jeedom.com/forum/viewtopic.php?p=744328#p744328)
+* [Changelog](https://github.com/Sh0n/docs/blob/master/weconnect/Changelog.md)
+* [Forum dédié (support, demandes d'évolutions...)](https://community.jeedom.com/t/plugin-tiers-we-connect-volkswagen/10262)
