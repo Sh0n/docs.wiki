@@ -27,6 +27,6 @@ Deux champs sont obligatoires :
 * Commande : commande telnet à envoyer à l'appareil
 
 # Bug report ou demande d'évolution ?
-Pout tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] Telnet](https://www.jeedom.com/forum/viewtopic.php?f=135&t=45796).
+Pour tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] Telnet](https://www.jeedom.com/forum/viewtopic.php?f=135&t=45796).
 
 Je m'efforcerais de répondre dans les meilleurs délais à vos requêtes :)
