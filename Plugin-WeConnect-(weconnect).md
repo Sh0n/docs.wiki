@@ -40,6 +40,6 @@ Actuellement, voici la liste des informations et des actions disponibles dans le
 - Démarrer/Arrêter le dégivrage des vitres
 
 # Bug report ou demande d'évolution ?
-Pour tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez m'écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] WeConnect](https://community.jeedom.com/t/plugin-tiers-we-connect-volkswagen/10262).
+Pour tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez m'écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] WeConnect](https://community.jeedom.com/t/plugin-tiers-we-connect-volkswagen).
 
 Je m'efforcerai de répondre dans les meilleurs délais à vos requêtes :)
