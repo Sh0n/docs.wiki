@@ -2,13 +2,13 @@
 
 * [Documentation](https://github.com/Sh0n/docs/wiki/Plugin-Heos-(heosCLI)) 
 * [Changelog](https://github.com/Sh0n/docs/blob/master/heosCLI/Changelog.md)
-* [Forum dédié (support, demandes d'évolutions...)](https://www.jeedom.com/forum/viewtopic.php?f=135&t=45796)
+* [Forum dédié (support, demandes d'évolutions...)](https://community.jeedom.com/t/plugin-tiers-sujet-principal-heos-marantz-denon)
 
 **Plugin Telnet (telnet)**
 
 * [Documentation](https://github.com/Sh0n/docs/wiki/Plugin-Telnet-(telnet)) 
 * [Changelog](https://github.com/Sh0n/docs/blob/master/telnet/Changelog.md)
-* [Forum dédié (support, demandes d'évolutions...)](https://www.jeedom.com/forum/viewtopic.php?p=744328#p744328)
+* [Forum dédié (support, demandes d'évolutions...)](https://community.jeedom.com/t/plugin-tiers-sujet-principal-plugin-telnet/12835)
 
 **Plugin WeConnect (weconnect)**
 
