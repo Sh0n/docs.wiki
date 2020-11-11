@@ -25,10 +25,10 @@ Trois champs sont à paramétrer :
 * Nom : libellé que vous souhaitez donner à la commande (icône facultatif)
 * Type : commande de type Action ou Info
 * Commande : commande telnet à envoyer à l'appareil
-> Toutes les commandes de type Info seront automatiquement mises à jour toutes les minutes grâce au cron du plugin (désactivante).
+> Toutes les commandes de type Info seront automatiquement mises à jour toutes les minutes grâce au cron du plugin (désactivable).
 Elles peuvent également être mises à jour manuellement grâce à la commande Rafraichir présente par défaut dès la création de l'équipement.
 
 # Bug report ou demande d'évolution ?
-Pour tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] Telnet](https://community.jeedom.com/t/plugin-tiers-sujet-principal-plugin-telnet/12835).
+Pour tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] Telnet](https://community.jeedom.com/t/plugin-tiers-sujet-principal-plugin-telnet).
 
-Je m'efforcerais de répondre dans les meilleurs délais à vos requêtes :)
+Je m'efforcerai de répondre dans les meilleurs délais à vos requêtes :)
