@@ -74,4 +74,4 @@ Ces commandes proposent une liste de choix possibles :
 # Bug report ou demande d'évolution ?
 Pout tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] HEOS (Marantz/Denon)](https://community.jeedom.com/t/plugin-tiers-sujet-principal-heos-marantz-denon).
 
-Je m'efforcerais de répondre dans les meilleurs délais à vos requêtes :)
+Je m'efforcerai de répondre dans les meilleurs délais à vos requêtes :)
