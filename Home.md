@@ -8,7 +8,7 @@
 
 * [Documentation](https://github.com/Sh0n/docs/wiki/Plugin-Telnet-(telnet)) 
 * [Changelog](https://github.com/Sh0n/docs/blob/master/telnet/Changelog.md)
-* [Forum dédié (support, demandes d'évolutions...)](https://community.jeedom.com/t/plugin-tiers-sujet-principal-plugin-telnet/12835)
+* [Forum dédié (support, demandes d'évolutions...)](https://community.jeedom.com/t/plugin-tiers-sujet-principal-plugin-telnet)
 
 **Plugin WeConnect (weconnect)**
 
