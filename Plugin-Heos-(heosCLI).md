@@ -70,6 +70,7 @@ Ces commandes proposent une liste de choix possibles :
 > L'index du favoris correspond à la position du favoris dans la liste des favoris disponible depuis le widget ou sur l'application Heos (index de départ : 1).
 
 ![Screenshot](https://github.com/Sh0n/docs/blob/master/heosCLI/plugin_screenshot4.png)
+* Input : [AUX IN 1] [AUX IN 2] [AUX IN 3] [AUX IN 4] [AUX SINGLE] [AUX 1] [AUX 2] [AUX 3] [AUX 4] [AUX 5] [AUX 6] [AUX 7] [LINE IN 1] [LINE IN 2] [LINE IN 3] [LINE IN 4] [COAX IN 1] [COAX IN 2] [OPTICAL IN 1] [OPTICAL IN 2] [HDMI IN 1] [HDMI IN 2] [HDMI IN 3] [HDMI IN 4]  [HDMI ARC 1] [CABLE SAT] [DVD] [BLURAY] [GAME] [MEDIA PLAYER] [CD] [TUNER] [HD RADIO] [TV AUDIO] [PHONO] [USB DAC] [ANALOG IN 1] [ANALOG IN 2]  [RECORDER IN 1]
 
 # Bug report ou demande d'évolution ?
 Pout tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] HEOS (Marantz/Denon)](https://community.jeedom.com/t/plugin-tiers-sujet-principal-heos-marantz-denon).
