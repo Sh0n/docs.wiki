@@ -38,7 +38,8 @@ Chaque commande de type info dispose de 3 paramètres :
 - Historiser : indique si les valeurs de la commande doit être historiée, utile si vous souhaitez faire des statistiques sur une données
 - Actualiser : indique si lors du refresh des données de l'équipement (refresh manuel ou via le cron) cette information doit être mise à jour
 
-# Véhicules compatibles et testé (liste non exhaustive, voir plus bas)
+# Véhicules compatibles et testé
+(liste non exhaustive, voir plus bas)
 - Golf VII GTE _(liste des commandes à venir)_
 - ID.4 _(liste des commandes à venir)_
 
