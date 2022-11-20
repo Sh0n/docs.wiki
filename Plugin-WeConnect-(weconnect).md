@@ -1,6 +1,8 @@
 # Description
 
-Le plugin WeConnect vous permet de profiter des services Volkswagen We Connect/Car-Net depuis votre Jeedom.
+Le plugin WeConnect vous permet d'utiliser les informations et action des services Volkswagen WeConnect depuis votre Jeedom.
+
+Ce plugin s'appuie sur la librairie python [weconnect-cli de Till Steinbach](https://github.com/tillsteinbach/WeConnect-cli).
 
 # Pré-requis
 
@@ -13,33 +15,42 @@ Pour en savoir plus, consulter le site officiel à l'adresse ci-dessous :
 
 Après installation, rendez-vous dans la configuration du plugin afin de remplir 2 champs essentiels au bon fonctionnement du plugin : 
 
-- Adresse email : adresse email utilisée pour vous identifier sur le site WeConnect
-- Mot de passe : mot de passe utiliser pour vous connecter au service 
+- **Adresse email** : adresse email utilisée pour vous identifier sur le site WeConnect
+- **Mot de passe** : mot de passe utilisé pour vous identifier sur le site WeConnect
 
-Une fois ces informations renseignées, vous pouvez créer un équipement.
-Aucune autre configuration n'est nécessaire.
+Un autre paramètre est disponible, _Clé API Google Maps_. Celle-ci est utile si vous souhaitez voir apparaitre sur votre Jeedom une carte Google Maps affichant la position de votre véhicule. Ce paramètre est facultatif à l'utilisation du plugin (utile uniquement pour la commande _Carte_).
 
-Actuellement, voici la liste des informations et des actions disponibles dans le plugin : 
+Une fois ces informations renseignées, vous pouvez sauvegarder et créer un nouvel équipement.
 
-### Informations
+
+# Informations disponibles par défaut
+Il existe une configuration commune à tous les véhicules. Celle-ci est suceptible d'évoluer et propose pour l'instant :
 - Modèle
 - Année
 - Kilométrage
 - Nom
-- Service
-- Autonomie électrique
-- Etat de la charge
-- Temps de charge restant
-- Etat de la climatisation
-- Température
-- Etat du dégivrage des vitres
 
-### Actions
-- Démarrer/Arrêter la charge
-- Démarrer/Arrêter la climatisation
-- Démarrer/Arrêter le dégivrage des vitres
+Chaque véhicule dispose ensuite de ses propres commandes (info et action).
+
+# Fonctionnement des commandes de type info
+Chaque commande de type info dispose de 3 paramètres : 
+- Afficher : indique si la commande doit ou non être affichée
+- Historiser : indique si les valeurs de la commande doit être historiée, utile si vous souhaitez faire des statistiques sur une données
+- Actualiser : indique si lors du refresh des données de l'équipement (refresh manuel ou via le cron) cette information doit être mise à jour
+
+# Véhicules compatibles et testé (liste non exhaustive, voir plus bas)
+- Golf VII GTE _(liste des commandes à venir)_
+- ID.4 _(liste des commandes à venir)_
+
+# Ajout de la configuration d'un nouveau véhicule
+
+Si votre véhicule ne dispose pas d'un fichier de configuration spécifique vous en serez informé lors de l'enregistrement de votre équipement. Si vous souhaitez l'ajout de votre véhicule, suivez les quelques étapes suivantes : 
+- Activez le mode _Debug_ dans la configuration des logs du plugin
+- Relancez un enregistrement de votre équipement
+- Rendez-vous dans les logs de Jeedom et relevez les deux lignes suivantes : **FULL DATA** & **FULL DATA ACTION**
+- Communiquez moi ces lignes via le sujet du plugin [[Plugin Tiers][Sujet Principal] WeConnect](https://community.jeedom.com/t/plugin-tiers-sujet-principal-weconnect)
 
 # Bug report ou demande d'évolution ?
-Pour tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez m'écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] WeConnect](https://community.jeedom.com/t/plugin-tiers-we-connect-volkswagen).
+Pour tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez m'écrire via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] WeConnect](https://community.jeedom.com/t/plugin-tiers-sujet-principal-weconnect).
 
 Je m'efforcerai de répondre dans les meilleurs délais à vos requêtes :)
