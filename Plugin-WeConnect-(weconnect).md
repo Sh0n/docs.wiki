@@ -11,6 +11,8 @@ Pour en savoir plus, consulter le site officiel à l'adresse ci-dessous :
 
 [https://www.volkswagen.fr/fr/monter-a-bord/nos-solutions-connectees/we-connect/activation.html](https://www.volkswagen.fr/fr/monter-a-bord/nos-solutions-connectees/we-connect/activation.html)
 
+**Vous devez ensuite absolument télécharger l'application WeConnect ID, vous connecter une première fois avec vos identifiants et accepter les conditions générales d'utilisation.**
+
 # Utilisation
 
 Après installation, rendez-vous dans la configuration du plugin afin de remplir 2 champs essentiels au bon fonctionnement du plugin : 
