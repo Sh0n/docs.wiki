@@ -42,8 +42,18 @@ Chaque commande de type info dispose de 3 paramètres :
 
 # Véhicules compatibles et testés
 (liste non exhaustive, voir plus bas)
-- Golf VII GTE _(liste des commandes à venir)_
-- ID.4 _(liste des commandes à venir)_
+- Golf VII GTE
+- Passat Variant GTE
+- Transporter
+- ID.4
+- ID.3
+
+# Cas particuliers
+Certains véhicules ne répondent pas à la commande _/model_ permettant automatiquement de détecter le modèle de véhicule et de lui associer les commandes dédiées.
+Pour palier à cela, inscrivez simplement le modèle dans le nom donné à votre véhicule (ex : Transporter de Sh0n).
+
+Cette méthode est actuellement valable pour les modèles suivants : 
+- Transporter
 
 # Ajout de la configuration d'un nouveau véhicule
 
