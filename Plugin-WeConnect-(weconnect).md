@@ -63,9 +63,9 @@ Si votre véhicule ne dispose pas d'un fichier de configuration spécifique vous
 - Activez le mode _Debug_ dans la configuration des logs du plugin
 - Relancez un enregistrement de votre équipement
 - Rendez-vous dans les logs de Jeedom et relevez les deux lignes suivantes : **FULL DATA** & **FULL DATA ACTION**
-- Communiquez moi ces lignes via la plateforme Community de Jeedom
+- Communiquez moi ces lignes via [la plateforme Community de Jeedom](https://community.jeedom.com/tag/plugin-weconnect) en créant un nouveau sujet en n’oubliant pas de taguer le plugin
 
 # Bug report ou demande d'évolution ?
-Pour tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez démarrer un post sur via le post dédié sur le forum Jeedom : [[Plugin Tiers][Sujet Principal] WeConnect](https://community.jeedom.com/t/plugin-tiers-sujet-principal-weconnect).
+Pour tous problèmes rencontrés avec le plugin ou pour toute demande de modification/d'ajout de commande ou autre, vous pouvez consulter les sujets existants ou démarrer un nouveau post via la plateforme community Jeedom : [Sujets WeConnect](https://community.jeedom.com/tag/plugin-weconnect).
 
 Je m'efforcerai de répondre dans les meilleurs délais à vos requêtes :)
