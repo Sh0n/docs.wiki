@@ -49,6 +49,7 @@ Chaque commande de type info dispose de 3 paramètres :
 - Tiguan
 - ID.4
 - ID.3
+- e-Golf
 
 # Cas particuliers
 Certains véhicules ne répondent pas à la commande _/model_ permettant automatiquement de détecter le modèle de véhicule et de lui associer les commandes dédiées.
