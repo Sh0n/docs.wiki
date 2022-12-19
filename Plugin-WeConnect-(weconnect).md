@@ -31,6 +31,9 @@ Il existe une configuration commune à tous les véhicules. Celle-ci est sucepti
 - Année
 - Kilométrage
 - Nom
+- Longitude
+- Latitude
+- Localisation (latitude,longitude)
 
 Chaque véhicule dispose ensuite de ses propres commandes (info et action).
 
