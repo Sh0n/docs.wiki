@@ -35,6 +35,8 @@ Il existe une configuration commune à tous les véhicules. Celle-ci est sucepti
 - Latitude
 - Localisation (latitude,longitude)
 
+> `Attention, la commande Localisation est une simple concaténation des commandes latitude et longitude. Elles doivent donc être activées et actualisées pour que celle-ci fonctionne.`
+
 Chaque véhicule dispose ensuite de ses propres commandes (info et action).
 
 # Fonctionnement des commandes de type info
