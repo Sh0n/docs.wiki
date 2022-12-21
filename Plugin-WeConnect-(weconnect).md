@@ -35,7 +35,7 @@ Il existe une configuration commune à tous les véhicules. Celle-ci est sucepti
 - Latitude
 - Localisation (latitude,longitude)
 
-> `Attention, la commande Localisation est une simple concaténation des commandes latitude et longitude. Elles doivent donc être activées et actualisées pour que celle-ci fonctionne.`
+>Attention, la commande Localisation est une simple concaténation des commandes latitude et longitude. Elles doivent donc être activées et actualisées pour que celle-ci fonctionne.
 
 Chaque véhicule dispose ensuite de ses propres commandes (info et action).
 
@@ -44,6 +44,9 @@ Chaque commande de type info dispose de 3 paramètres :
 - *Afficher* : indique si la commande doit ou non être affichée
 - *Historiser* : indique si la valeur de la commande doit être historisée, utile si vous souhaitez faire des statistiques sur une donnée
 - *Actualiser* : indique si lors du refresh des données de l'équipement (refresh manuel ou via le cron) cette information doit être mise à jour
+
+`IMPORTANT` : si vous ne cochez pas le paramètre **Actualiser**, la valeur de cette commande ne sera pas actualisée !
+Cela permet de ne pas rafraîchir inutilement une commande (par exemple le modèle ou le nom du véhicule), ou au contraire de rafraîchir une valeur sans afficher celle-ci sur le dashboard (donc sans cocher le paramètre **Afficher**) mais pour pouvoir l'exploiter par ailleurs.
 
 # Véhicules compatibles et testés
 (liste non exhaustive, voir plus bas)
