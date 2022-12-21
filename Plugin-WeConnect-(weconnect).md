@@ -49,6 +49,7 @@ Chaque commande de type info dispose de 3 paramètres :
 (liste non exhaustive, voir plus bas)
 - Golf VII GTE
 - Passat Variant GTE
+- Passat GTE
 - Transporter
 - Polo
 - Tiguan
