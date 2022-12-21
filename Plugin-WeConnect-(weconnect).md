@@ -45,7 +45,7 @@ Chaque commande de type info dispose de 3 paramètres :
 - *Historiser* : indique si la valeur de la commande doit être historisée, utile si vous souhaitez faire des statistiques sur une donnée
 - *Actualiser* : indique si lors du refresh des données de l'équipement (refresh manuel ou via le cron) cette information doit être mise à jour
 
-`IMPORTANT` : si vous ne cochez pas le paramètre **Actualiser**, la valeur de cette commande ne sera pas actualisée !
+`IMPORTANT` : si vous ne cochez pas le paramètre **Actualiser**, la valeur de cette commande ne sera pas actualisée ! 
 Cela permet de ne pas rafraîchir inutilement une commande (par exemple le modèle ou le nom du véhicule), ou au contraire de rafraîchir une valeur sans afficher celle-ci sur le dashboard (donc sans cocher le paramètre **Afficher**) mais pour pouvoir l'exploiter par ailleurs.
 
 # Véhicules compatibles et testés
