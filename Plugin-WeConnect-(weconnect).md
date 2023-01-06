@@ -50,16 +50,17 @@ Cela permet de ne pas rafraîchir inutilement une commande (par exemple le modè
 
 # Véhicules compatibles et testés
 (liste non exhaustive, voir plus bas)
-- Golf VII GTE
-- Passat Variant GTE
-- Passat GTE
-- Transporter
-- Polo
-- Tiguan
-- ID.4
-- ID.3
+- Arteon
 - e-Golf
 - e-up!
+- Golf VII GTE
+- ID.3
+- ID.4
+- Passat GTE
+- Passat Variant GTE
+- Polo
+- Tiguan
+- Transporter
 
 # Cas particuliers
 Certains véhicules ne répondent pas à la commande _/model_ permettant automatiquement de détecter le modèle de véhicule et de lui associer les commandes dédiées.
