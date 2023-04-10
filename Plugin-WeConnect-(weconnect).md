@@ -1,8 +1,19 @@
+# ⚠️ Avertissements ⚠️
+
+**❗❗❗Ce plugin est compatible uniquement avec python 3.8❗❗❗**
+ 
+**Si vous n'êtes pas en mesure d'installer manuellement python 3.8 n'achetez pas ce plugin.**
+
+Jeedom tournant sur Debian 1O, la version de python est normalement la 3.7. Il est possible d'installer manuellement une autre version de python mais n'en faites pas la version par défaut de votre système au risque de perturber tous les autres plugins utilisant python 3.7.
+
+Sur Debian 10, utilisez ce simple tuto : https://morioh.com/p/70d9c6c9a22c
+
 # Description
 
 Le plugin WeConnect vous permet d'utiliser les informations et action des services Volkswagen WeConnect depuis votre Jeedom.
 
 Ce plugin s'appuie sur la librairie python [weconnect-cli de Till Steinbach](https://github.com/tillsteinbach/WeConnect-cli).
+
 
 # Pré-requis
 
