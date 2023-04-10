@@ -1,4 +1,4 @@
-# ⚠️ Avertissements ⚠️
+# ⚠️ Avertissement ⚠️
 
 **❗❗❗Ce plugin est compatible uniquement avec python 3.8❗❗❗**
  
