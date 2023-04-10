@@ -6,7 +6,7 @@
 
 Jeedom tournant sur Debian 1O, la version de python est normalement la 3.7. Il est possible d'installer manuellement une autre version de python mais n'en faites pas la version par défaut de votre système au risque de perturber tous les autres plugins utilisant python 3.7.
 
-Sur Debian 10, utilisez ce simple tuto : https://morioh.com/p/70d9c6c9a22c
+Sur Debian 10, utilisez par exemple ce simple tuto : https://morioh.com/p/70d9c6c9a22c
 
 # Description
 
